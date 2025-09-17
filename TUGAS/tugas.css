@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, 'Times New Roman';
+  margin: 10px;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-color: #444;
+  text-align: center;
+}
+
+header img {
+  width: 100%;
+  height: auto;  
+  display: block;
+}
+
+/* Menu samping */
+aside {
+    float: left;
+    width: 15%;
+    background-color: #40d3ae;
+    padding: 10px;
+}
+
+aside ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+aside li {
+  margin: 10px 20px;
+}
+
+aside a {
+  text-decoration: none;
+  color: #15060f;
+}
+
+/* Konten utama */
+section {
+  float: right;
+  width: 85%;
+  padding: 15px;
+  background-color: #6b93e9;
+}
+
+/* Footer */
+footer {
+  clear: both;
+  text-align: center;
+  background-color: #bf8739;
+  color: #fff;
+  padding: 10px;
+}
